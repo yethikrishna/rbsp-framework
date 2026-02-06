@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "entries": {
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\__init__.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\__init__.py",
+      "relative_path": "rbsp/__init__.py",
+      "content_hash": "6648e7f6f9d75b6d77a3622f9927f696",
+      "size": 573,
+      "modified": 1770371770.5669203,
+      "token_count": 66
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\core\\bloom.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\core\\bloom.py",
+      "relative_path": "rbsp/core/bloom.py",
+      "content_hash": "8b391cdb06cd9c7f22f0c182b1fadcf8",
+      "size": 11498,
+      "modified": 1770371541.8055968,
+      "token_count": 1295
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\core\\encoding.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\core\\encoding.py",
+      "relative_path": "rbsp/core/encoding.py",
+      "content_hash": "646d8946cee5c9e7bb37c38f565672ee",
+      "size": 6184,
+      "modified": 1770371343.6640542,
+      "token_count": 666
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\core\\lsh.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\core\\lsh.py",
+      "relative_path": "rbsp/core/lsh.py",
+      "content_hash": "c02ddaa66885df792c6605480f21fac9",
+      "size": 10362,
+      "modified": 1770371457.564086,
+      "token_count": 1144
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\core\\registry.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\core\\registry.py",
+      "relative_path": "rbsp/core/registry.py",
+      "content_hash": "7dc843f9236ba3fc170ed894fe652f41",
+      "size": 15411,
+      "modified": 1770371800.136767,
+      "token_count": 1602
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\core\\signature.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\core\\signature.py",
+      "relative_path": "rbsp/core/signature.py",
+      "content_hash": "637a4b67b947449a4ed495df8be0a7da",
+      "size": 8121,
+      "modified": 1770371436.0628448,
+      "token_count": 878
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\core\\__init__.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\core\\__init__.py",
+      "relative_path": "rbsp/core/__init__.py",
+      "content_hash": "ef55a286c7c4fcb1d8bf96f821bac04b",
+      "size": 1553,
+      "modified": 1770371719.833993,
+      "token_count": 140
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\indexer\\clusters.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\indexer\\clusters.py",
+      "relative_path": "rbsp/indexer/clusters.py",
+      "content_hash": "bc1743ecf674d5e4efc81e3aab9e2545",
+      "size": 7868,
+      "modified": 1770371823.202984,
+      "token_count": 848
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\indexer\\incremental.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\indexer\\incremental.py",
+      "relative_path": "rbsp/indexer/incremental.py",
+      "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "size": 0,
+      "modified": 1770371436.0687182,
+      "token_count": 0
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\indexer\\inverted.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\indexer\\inverted.py",
+      "relative_path": "rbsp/indexer/inverted.py",
+      "content_hash": "8d6fd103e65240e54bd4c88529120d26",
+      "size": 10010,
+      "modified": 1770371730.168779,
+      "token_count": 1047
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\indexer\\mmap_store.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\indexer\\mmap_store.py",
+      "relative_path": "rbsp/indexer/mmap_store.py",
+      "content_hash": "8396a36bd3342d965f4a22fc15326d19",
+      "size": 15461,
+      "modified": 1770371706.41864,
+      "token_count": 1556
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\indexer\\preindex.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\indexer\\preindex.py",
+      "relative_path": "rbsp/indexer/preindex.py",
+      "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "size": 0,
+      "modified": 1770371436.0659523,
+      "token_count": 0
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\indexer\\watcher.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\indexer\\watcher.py",
+      "relative_path": "rbsp/indexer/watcher.py",
+      "content_hash": "79380b6159e7086c1cebbadc5016abb3",
+      "size": 16239,
+      "modified": 1770371880.479985,
+      "token_count": 1423
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\indexer\\__init__.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\indexer\\__init__.py",
+      "relative_path": "rbsp/indexer/__init__.py",
+      "content_hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "size": 0,
+      "modified": 1770371436.0640879,
+      "token_count": 0
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\query\\parser.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\query\\parser.py",
+      "relative_path": "rbsp/query/parser.py",
+      "content_hash": "9045552cdd45e96e6c5d532db7855581",
+      "size": 8862,
+      "modified": 1770371673.3638868,
+      "token_count": 907
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\query\\ranker.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\query\\ranker.py",
+      "relative_path": "rbsp/query/ranker.py",
+      "content_hash": "8dd5b8a294dd658d36c919d65e50d852",
+      "size": 8108,
+      "modified": 1770371819.244324,
+      "token_count": 840
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\query\\resolver.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\query\\resolver.py",
+      "relative_path": "rbsp/query/resolver.py",
+      "content_hash": "24d610241a8fddd098180d1189e94b87",
+      "size": 12524,
+      "modified": 1770371870.8866696,
+      "token_count": 1250
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\query\\resonance.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\query\\resonance.py",
+      "relative_path": "rbsp/query/resonance.py",
+      "content_hash": "4fdcdb87d8a450908c397892f739ecb6",
+      "size": 13055,
+      "modified": 1770371722.7199411,
+      "token_count": 1412
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\query\\semantic.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\query\\semantic.py",
+      "relative_path": "rbsp/query/semantic.py",
+      "content_hash": "2cf0425797d5c8133015d57215758b1b",
+      "size": 8394,
+      "modified": 1770371778.3765354,
+      "token_count": 847
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\query\\signal.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\query\\signal.py",
+      "relative_path": "rbsp/query/signal.py",
+      "content_hash": "88b501a76aa11c88ee47f0784d6f8d66",
+      "size": 5966,
+      "modified": 1770371632.0816836,
+      "token_count": 640
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\query\\__init__.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\query\\__init__.py",
+      "relative_path": "rbsp/query/__init__.py",
+      "content_hash": "8bec6e55f772a1537c651849f38bef6d",
+      "size": 1715,
+      "modified": 1770371886.7398548,
+      "token_count": 140
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\runtime\\api.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\runtime\\api.py",
+      "relative_path": "rbsp/runtime/api.py",
+      "content_hash": "b1b77bf7ea930eb624a05cb96525ce45",
+      "size": 3952,
+      "modified": 1770371670.9470868,
+      "token_count": 451
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\runtime\\cli.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\runtime\\cli.py",
+      "relative_path": "rbsp/runtime/cli.py",
+      "content_hash": "5c7a94eb9053a4cd8bfb15201b2e0805",
+      "size": 12638,
+      "modified": 1770371710.5200734,
+      "token_count": 1369
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\runtime\\config.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\runtime\\config.py",
+      "relative_path": "rbsp/runtime/config.py",
+      "content_hash": "7c2bc9c8795897fb86935ed0c626722d",
+      "size": 11317,
+      "modified": 1770371578.7010684,
+      "token_count": 1135
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\runtime\\engine.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\runtime\\engine.py",
+      "relative_path": "rbsp/runtime/engine.py",
+      "content_hash": "b96e3963ae790f26dabb70d547c1c000",
+      "size": 20268,
+      "modified": 1770371644.9099917,
+      "token_count": 1890
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\runtime\\platform.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\runtime\\platform.py",
+      "relative_path": "rbsp/runtime/platform.py",
+      "content_hash": "bc16e5f80a23cc846bd0d0d76db301aa",
+      "size": 11857,
+      "modified": 1770371536.4633229,
+      "token_count": 1247
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\runtime\\plugins.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\runtime\\plugins.py",
+      "relative_path": "rbsp/runtime/plugins.py",
+      "content_hash": "cc016e9a0b757852b0cd02b2c360789e",
+      "size": 9455,
+      "modified": 1770371591.8469965,
+      "token_count": 934
+    },
+    "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\runtime\\__init__.py": {
+      "path": "C:\\Users\\kkvin\\rbsp-framework\\src\\rbsp\\runtime\\__init__.py",
+      "relative_path": "rbsp/runtime/__init__.py",
+      "content_hash": "f011f47a7ffd0120b85693c35c5453f6",
+      "size": 669,
+      "modified": 1770371534.1509666,
+      "token_count": 70
+    }
+  },
+  "updated": 1770371930.4373631
+}

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rbsp"
+version = "0.1.0"
+description = "Resonance-Based Semantic Protocol - Ultra-fast search and indexing"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "kkvin", email = "kkvin@users.noreply.github.com"},
+]
+requires-python = ">=3.9"
+keywords = ["search", "indexing", "semantic", "protocol"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing :: Indexing",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[project.scripts]
+rbsp = "rbsp.runtime.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/kkvin/rbsp-framework"
+Repository = "https://github.com/kkvin/rbsp-framework"
+Documentation = "https://github.com/kkvin/rbsp-framework#readme"
+"Bug Tracker" = "https://github.com/kkvin/rbsp-framework/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
