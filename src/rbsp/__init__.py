@@ -16,7 +16,7 @@ Quick start::
 from rbsp.runtime.api import resolve, search, index, init
 from rbsp.runtime.engine import RBSPEngine
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "resolve",
