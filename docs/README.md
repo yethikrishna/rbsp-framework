@@ -1,4 +1,4 @@
-[![CI](https://github.com/kkvin/rbsp-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/kkvin/rbsp-framework/actions/workflows/ci.yml)
+[![CI](https://github.com/yethikrishna/rbsp-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/yethikrishna/rbsp-framework/actions/workflows/ci.yml)
 [![PyPI version](https://img.shields.io/pypi/v/rbsp)](https://pypi.org/project/rbsp/)
 [![Python versions](https://img.shields.io/pypi/pyversions/rbsp)](https://pypi.org/project/rbsp/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)

@@ -4,7 +4,7 @@
 with BM25 ranking, HNSW vector search, resonance-based hybrid fusion, and a built-in
 HTTP API. 85 modules. 3,233 tests. No pip install required beyond Python 3.9+.
 
-[![CI](https://github.com/kkvin/rbsp-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/kkvin/rbsp-framework/actions/workflows/ci.yml)
+[![CI](https://github.com/yethikrishna/rbsp-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/yethikrishna/rbsp-framework/actions/workflows/ci.yml)
 [![PyPI version](https://img.shields.io/pypi/v/rbsp)](https://pypi.org/project/rbsp/)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
@@ -39,7 +39,7 @@ pip install rbsp
 Or install from source:
 
 ```bash
-git clone https://github.com/kkvin/rbsp-framework.git
+git clone https://github.com/yethikrishna/rbsp-framework.git
 cd rbsp-framework
 pip install -e .
 ```
@@ -395,7 +395,7 @@ python benchmarks/benchmark_e2e.py       # End-to-end pipeline
 ### Setup
 
 ```bash
-git clone https://github.com/kkvin/rbsp-framework.git
+git clone https://github.com/yethikrishna/rbsp-framework.git
 cd rbsp-framework
 pip install -e ".[dev]"
 ```

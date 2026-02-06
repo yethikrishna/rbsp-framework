@@ -124,4 +124,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - All tests run without external services or API keys
 - Benchmark suite for core, indexing, search, vector, and end-to-end performance
 
-[0.1.0]: https://github.com/kkvin/rbsp-framework/releases/tag/v0.1.0
+[0.1.0]: https://github.com/yethikrishna/rbsp-framework/releases/tag/v0.1.0

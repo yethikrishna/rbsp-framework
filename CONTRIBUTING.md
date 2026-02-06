@@ -16,7 +16,7 @@ Python standard library.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/kkvin/rbsp-framework.git
+   git clone https://github.com/yethikrishna/rbsp-framework.git
    cd rbsp-framework
    ```
 
@@ -122,7 +122,7 @@ never appear in the core `dependencies` list.
 ## Reporting Issues
 
 Please open an issue at
-[github.com/kkvin/rbsp-framework/issues](https://github.com/kkvin/rbsp-framework/issues)
+[github.com/yethikrishna/rbsp-framework/issues](https://github.com/yethikrishna/rbsp-framework/issues)
 with:
 
 - A clear description of the problem or feature request

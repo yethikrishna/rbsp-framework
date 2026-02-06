@@ -9,7 +9,7 @@ description = "Resonance-Based Semantic Protocol - Ultra-fast search and indexin
 readme = "README.md"
 license = {text = "MIT"}
 authors = [
-    {name = "kkvin", email = "kkvin@users.noreply.github.com"},
+    {name = "yethikrishna", email = "yethikrishna@users.noreply.github.com"},
 ]
 requires-python = ">=3.9"
 keywords = ["search", "indexing", "semantic", "protocol"]
@@ -32,10 +32,10 @@ dependencies = []
 rbsp = "rbsp.runtime.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/kkvin/rbsp-framework"
-Repository = "https://github.com/kkvin/rbsp-framework"
-Documentation = "https://github.com/kkvin/rbsp-framework#readme"
-"Bug Tracker" = "https://github.com/kkvin/rbsp-framework/issues"
+Homepage = "https://github.com/yethikrishna/rbsp-framework"
+Repository = "https://github.com/yethikrishna/rbsp-framework"
+Documentation = "https://github.com/yethikrishna/rbsp-framework#readme"
+"Bug Tracker" = "https://github.com/yethikrishna/rbsp-framework/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
